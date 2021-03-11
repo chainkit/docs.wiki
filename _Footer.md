@@ -1,1 +1,1 @@
-Chainkit | www.chainkit.com | info@chainkit.com
+Chainkit | www.chainkit.com | info@chainkit.com | Twitter | LinkedIn | Facebook
