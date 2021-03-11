@@ -1,3 +1,7 @@
+See it in action
+* [Schedule demo](#)
+* [Request POC](#)
+
 White Papers
 * [Tech platform overview](https://chainkit.com/xim-whitepaper)
 * [Chains of Custody Primer](#)
