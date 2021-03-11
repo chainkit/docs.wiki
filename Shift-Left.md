@@ -1,5 +1,3 @@
-# Shift Left
-
 ## Definition of Shift-Left
 
 ![](https://github.com/jhansenc/hello_world/blob/master/Shift-Left.png)
