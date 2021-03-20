@@ -51,3 +51,29 @@ Sample Register Workflow
     * This request gets a transaction hash from the transaction receipt after writing into the ether blockchain (‘storage = public’)
 
 
+# BulkRegistration API
+
+* POST /bulkRegister
+    * Requires an Authorization: Bearer <token> header
+    * Requires QueryParams:  a list of assets (hash) and a storage (only one storage)
+        * Required fields:
+            * List of assets(this is a list of the crypto hash of your data that you wish to register)
+            * storage -- not multi chain supported, so use only one storage type.\
+            NOTE: The ETH test net is very slow due to high traffic.
+            * Example:\
+            assets={hash1}&assets={hash2}&assets={hash3}&storage={public}
+    * Returns a list of an entity id for the registered hash immediately. Transaction hash in dynamoDB will be updated after transactions go through
+        * Tip: Do not lose this entity Ids, we recommend storing it along with the metadata of your file or data that you hashed and registered. You’ll use this entity Id and a fresh version of the hash to verify the data later.
+
+Sample Register Workflow
+* Register a digital entity\
+    Sample request:\
+    `curl -X POST https://api.chainkit.com/bulkRegister?assets={$hash1}&assets={$hash2}&assets={$hash3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'`\
+
+    Sample response: `6472310544002350978 5649110910991902369 6058080910136885651`\
+    * The response is a list of the asset ids assigned to that hash
+    * This request gets a transaction hash from the transaction receipt after writing into the blockchain (ex: ‘storage = public’)
+
+
+# Verify API
+
