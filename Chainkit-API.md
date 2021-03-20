@@ -121,3 +121,35 @@ Sample Verify Workflow
     * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns **false**
 
 
+# Audit Logs
+
+We’re currently working with a number of early users to collect feedback and input for our audit logging features and roadmap. While we capture a tremendous amount of audit trail data, in this release, the API exposes minimal functionality and is essentially a raw export while we better understand the needs of our customers around audit trails. Please send feature suggestions and recommendations for our audit log roadmap to support@chainkit.com 
+
+* GET retrieveAccessLogs
+    * Requires an Authorization: Bearer <token> header
+    * Returns all access logs, as a list of Access objects
+
+* Access, which has three fields:
+    * assetId: The id of the asset that was the subject of this Access
+    * timestamp: The timestamp, in milliseconds since the Unix epoch, that the Access was attempted at
+    * transactionHash: TransactionHash from the blockchain (only available for ethereum now)
+
+Sample Audit Log API Workflow
+
+* Sample request\
+    `curl -X GET \
+  https://api.chainkit.com/logs -H 'Authorization: Bearer tewr6867tre254123gerw'`
+
+    * Sample response
+`[
+	{
+"assetId":"6747513168428382018",
+"transactionHash":"0x4f05b0a83493d0cfdf7cc60b04661fdc3a6b6f1de00901908b299ccf102abbcd",
+"Timestamp":"1556926744798"
+}
+ 
+]`
+
+    transactionHash = null when storage is not public.
+    * As of now, there are no parameters required but decoding the access token filter with the username and showing this user’s results.
+    * Failed accesses are flushed to the blockchain immediately. Successful requests are batched and flushed to the blockchain when either enough successful access attempts have accumulated or a defined amount of time has elapsed (currently one minute)
