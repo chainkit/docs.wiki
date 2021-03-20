@@ -70,10 +70,54 @@ Sample Register Workflow
     Sample request:\
     `curl -X POST https://api.chainkit.com/bulkRegister?assets={$hash1}&assets={$hash2}&assets={$hash3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'`\
 
-    Sample response: `6472310544002350978 5649110910991902369 6058080910136885651`\
+    Sample response: `6472310544002350978 5649110910991902369 6058080910136885651`
     * The response is a list of the asset ids assigned to that hash
     * This request gets a transaction hash from the transaction receipt after writing into the blockchain (ex: ‘storage = public’)
 
 
 # Verify API
+* Request format:\
+    `GET https://api.chainkit.com/verify/{{entityId}}?hash={{hash}}&storage={{storage}}`
+
+    * Requires an Authorization: Bearer <token> header
+    * Verifies whether or not hash is the same as the stored hash for that entity ID
+    * Returns true if the submitted hash for that entity ID matches what was originally registered, or false if there is no match
+    * Note: Some hash or digests will put reserved http characters in the hash, which will cause a parsing and validation error. To avoid this, you should urlencode the hash before passing it to the verify API. Reserved characters from RFC 2396 include: ; / ? : @ & = + $, so if you think your hash might ever contain one of those characters, it’s best (and just good practice) to urlencode it before sending it to our verify API.
+
+Sample Verify Workflow
+* Verify a hash matches the stored hash for an asset
+    * Sample request\
+    `curl -X GET \ 'https://api.chainkit.com/verify/1521192881643?hash=123AB4DF&storage=private' \
+-H  'Authorization: Bearer tewr6867tre254123gerw'`
+    * Sample response: `true`
+    * The path parameter “1521192881643” in this example is the entity id of the asset to verify
+    * The query parameter hash is the value of the hash to verify against the originally stored hash for the provided asset id
+    * The Header Authorization: Bearer {{idToken}}  is the token for the authenticated the user attempting to verify the hash.
+    * If the provided user has appropriate permissions on an access policy for the provided asset and the provided hash matches the stored hash for the provided asset, returns true
+    * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns false
+    * If users use the ether then the verify api also get a transaction hash from the transaction receipt.
+
+# BulkVerify API
+
+* GET /bulkVerify\
+    `https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public}`
+
+    * Requires an Authorization: Bearer <token> header
+    * Requires queryParams: a list of assets, a list of assetIds (hash and assetId must be match) and storage
+    * Verifies whether or not hash is the same as the stored hash for that entity ID as well as checking if the storage contains the has
+    * Returns a list of boolean: true if the submitted hash for that entity ID matches what was originally registered in the storage, or false if there is no match in the storage. If the storage is not matched then returns ‘there is no digital asset (6472310544002350978) registered against this public storage’
+    * In DB, result = 1 if true, result = 0 if false, and result = 2 if the storage was wrong.
+
+Sample Verify Workflow
+
+* Verify a hash matches the stored hash for an asset
+    * Sample request\
+    `curl -X GET \ 'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'`
+
+    * Sample response: true,false,true 
+    * In the sample, hash1 and asset id must be match. Users can obtain an asset id from Registration API.
+    * The Header Authorization: Bearer {{accessToken}}  is the token for the authenticated the user attempting to verify the hash.
+    * If the provided user has appropriate permissions on an access policy for the provided asset and the provided hash matches the stored hash for the provided asset, returns **true**
+    * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns **false**
+
 
