@@ -9,6 +9,6 @@
 1. [SIEM Agent Deployment Guide](SIEM-Agent-Deployment-Guide)
 1. [SIFT Chainkit Integration](SIFT--Chainkit-Integration)
 1. [Splunk Plugin](Splunk-Plugin)
-1. 
+1. [Windows Agent Integration](Windows-Agent-Integration)
 
 
