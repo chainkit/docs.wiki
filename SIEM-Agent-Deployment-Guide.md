@@ -23,11 +23,11 @@ https://customer-url-hardening.chainkit.com/download?key=clientId
         * Setup Group Policy running MSIExec \
         A sample guide is here: [Deploy Lansweeper Agent](https://ethanthekiwi.wordpress.com/2020/04/25/deploy-lansweeper-agent-with-an-msi-and-group-policy/)
 1. How does the update/patch process work?
-   - Admin downloads new Chainkit-SIEM-20220401-fabcde3522523532.msi
-   - Setup Group Policy to Stop Service
-   - Run    
-```
-msiexec /i "Setup-Chainkit-SIEM-20220401-fabcde3522523532.msi" /quiet WRAPPED_ARGUMENTS="/SETUP_URL=http://customer-url-hardening.chainkit.com/download?key=clientId"
-```
+    * Admin downloads new Chainkit-SIEM-20220401-fabcde3522523532.msi
+    * Setup Group Policy to Stop Service
+    * Run    
+    ```
+    msiexec /i "Setup-Chainkit-SIEM-20220401-fabcde3522523532.msi" /quiet WRAPPED_ARGUMENTS="/SETUP_URL=http://customer-url-hardening.chainkit.com/download?key=clientId"
+    ```
     * MSI uploads new binaries, creates a new service item (versioned) and starts.
     * Admin uninstalls old service agent.
