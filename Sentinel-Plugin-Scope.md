@@ -35,6 +35,7 @@ Logstash: A new plug-in enables you to use Azure Sentinel as the output for Logs
 
 ## Customer Requirements
 The APAC team has a potential customer that is currently running a Splunk environment.  Several months ago, they announced that they were planning to migrate to a Sentinel platform due to rising costs of the Splunk environment.  The customer has been conducting a proof of concept for approximately 3 weeks now.  They are ingesting a small amount of data (10GB/day) and expect to wrap up their PoC by October 1st and run in full production 1 Jan 2021.
+
 The customer is Mediacorp, the equivalent of Time Warner in the US.  The Mediacorp empire owns all of the state run television and radio stations along with all major English, Chinese, Tamil and Malay language newspapers and publications.  They are part of Temasek Holdings, Singapore’s holding company who also have investments in the major Critical Information Infrastructure CII companies like telcos (SingTel, StarHub, M1), SMRT subway and bus, Taxi operator, Singapore Airlines and other public utilities, Port of Singapore Authority, Banking (DBS, Postbank), Grocery chain NTUC and Insurance NTUC Income and other
 
 
