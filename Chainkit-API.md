@@ -1,5 +1,5 @@
 # Authentication API 
-PencilDATA uses JSON Web Tokens (JWT), and you’ll authenticate to our token API with a username and password, which will return a JWT that your register, verify, and audit trail API requests will use in an Authorization header.
+Chainkit uses JSON Web Tokens (JWT), and you’ll authenticate to our token API with a username and password, which will return a JWT that your register, verify, and audit trail API requests will use in an Authorization header.
 
 ## Log in and get an API token
 
@@ -32,7 +32,7 @@ Sample Auth token request
     * Requires JSON in the body of the message
         * Required fields:
             * hash (this is the crypto hash of your data that you wish to register)
-            * storage -- options are public (ethereum/test net) or private (hyperledger provided by PencilDATA for testing, or your private/permissioned blockchain in production deployments)
+            * storage -- options are public (Ethereum), Private (On-Prem Hyperledger), Pencil (High Performance Blockchain) or VMware (Concord)
 NOTE: The ETH test net is very slow due to high traffic, and we strongly recommend you only use ‘private’ storage for testing.
             * Example: { hash: lk334asdjfl3209djalksdf, storage: private }
         * Now support multi chains so storage can be multiple storage types (storage = public, concord, private)
@@ -51,7 +51,7 @@ Sample Register Workflow
     * This request gets a transaction hash from the transaction receipt after writing into the ether blockchain (‘storage = public’)
 
 
-# BulkRegistration API
+# BulkRegister API
 
 * POST /bulkRegister
     * Requires an Authorization: Bearer <token> header
