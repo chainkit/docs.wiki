@@ -1,6 +1,5 @@
 See it in action
-* [Schedule demo](#)
-* [Request POC](#)
+* [Schedule demo or POC](https://chainkit.com/schedule-demo)
 
 White Papers
 * [Tech platform overview](https://chainkit.com/xim-whitepaper)
@@ -10,5 +9,5 @@ White Papers
 
 Blog
 * [How to: harden your Git repo](#)
-* [How to: cloud to air-gapped](#)
+* [How to: cloud to air-gapped](https://chainkit.com/blog/from-cloud-native-to-on-premise-air-gapped-environments)
 
