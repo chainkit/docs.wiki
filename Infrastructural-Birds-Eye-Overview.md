@@ -11,13 +11,20 @@
 * [AWS Regions Across the Globe that can run us](https://github.com/chainkit/docs/wiki/Infrastructural-Birds-Eye-Overview#cloud-regions-across-the-globe)
 
 # Infrastructure Basic Blocks
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-basicBlocks.png)
 # Private Blockchain Infrastructure
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-privateBlockchain.png)
 # Ethereum
 ## Architecture Diagram
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-ethereumArchitecture.png)
 ## Ethereum Smart Contracts - Solidity
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-ethereumSmartContracts.png)
 # Sawtooth
 ## Architecture Diagram
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-sawtoothArchitecture.png)
 # Hyperledger
 ## Architecture Diagram
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-hyperledgerFabric.png)
 # Cloud Regions Across the Globe
+https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-cloudRegions.png
 
