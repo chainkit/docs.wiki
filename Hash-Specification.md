@@ -2,15 +2,15 @@ This document describes how we currently hash data and harden it using Chainkit.
 
 Table of Contents
 * [Logstash to ELK Messages](https://github.com/chainkit/docs/wiki/Hash-Specification#logstash-to-elk-messages-individual)
-* Splunk to Splunk Messages
-* Description of Message Fields
-* Splunk Hashing Description
-* Oneshot Mode/Export Mode
-* Blocking Mode
-* QRadar Format
-* Normalization Algorithm
-* Range Appending Algorithm
-* Things to do
+* [Splunk to Splunk Messages](https://github.com/chainkit/docs/wiki/Hash-Specification#splunk-to-splunk-messages-batched)
+* [Description of Message Fields](https://github.com/chainkit/docs/wiki/Hash-Specification#description-of-message-fields)
+* [Splunk Hashing Description](https://github.com/chainkit/docs/wiki/Hash-Specification#splunk-hashing-description)
+    * [Oneshot Mode/Export Mode](https://github.com/chainkit/docs/wiki/Hash-Specification#oneshot-modeexport-mode)
+    * [Blocking Mode](https://github.com/chainkit/docs/wiki/Hash-Specification#blocking-mode)
+* [QRadar Format](https://github.com/chainkit/docs/wiki/Hash-Specification#qradar-format)
+* [Normalization Algorithm](https://github.com/chainkit/docs/wiki/Hash-Specification#normalization-algorithm)
+* [Range Appending Algorithm](https://github.com/chainkit/docs/wiki/Hash-Specification#range-appending-algorithm)
+* [Things to do](https://github.com/chainkit/docs/wiki/Hash-Specification#todos)
 
 # Logstash to ELK Messages (Individual)
 
@@ -124,12 +124,12 @@ Export this xml at once. Convert XML to String and hash it.
 "<?xml version='1.0' encoding='UTF-8'?>\\n<results preview='0'>\\n<meta>\\n<fieldOrder>\\n<field>_bkt</field>\\n<field>_cd</field>\\n<field>_indextime</field>\\n<field>_raw</field>\\n<field>_serial</field>\\n<field>_si</field>\\n<field>_sourcetype</field>\\n<field>_time</field>\\n<field>host</field>\\n<field>index</field>\\n<field>linecount</field>\\n<field>source</field>\\n<field>sourcetype</field>\\n<field>splunk_server</field>\\n</fieldOrder>\\n</meta>\\n\\t<result offset='0'>\\n\\t\\t<field k='_bkt'>\\n\\t\\t\\t<value><text>servers~4~27481611-AA86-4E38-9A08-11D1763A097B</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_cd'>\\n\\t\\t\\t<value><text>4:982730</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_indextime'>\\n\\t\\t\\t<value><text>1602811558</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_raw'><v xml:space='preserve' trunc='0'> Sub web event PayPal \\nCisco SNMP Polling event \\n Sub web event Compliance \\nCisco SNMP Polling event </v></field>\\n\\t\\t<field k='_serial'>\\n\\t\\t\\t<value><text>0</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_si'>\\n\\t\\t\\t<value><text>ip-172-31-47-29.us-east-2.compute.internal</text></value>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_sourcetype'>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_time'>\\n\\t\\t\\t<value><text>2020-10-15T18:25:57.000-07:00</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='host'>\\n\\t\\t\\t<value><text>server01</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='index'>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='linecount'>\\n\\t\\t\\t<value><text>4</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='source'>\\n\\t\\t\\t<value><text>/tmp/main/main.txt</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='sourcetype'>\\n\\t\\t\\t<value>"
 ```
 
-## QRadar Format
+# QRadar Format
 ```
 a=b|c=d
 ```
 
-## Normalization Algorithm
+# Normalization Algorithm
 
 1. Conversion to normalized message
 1. Remove fields that generated: assetId, hash, start_time, end_time, verified, uuid
@@ -138,7 +138,7 @@ a=b|c=d
 1. Hash the JSON
 1. Append the Hash, AssetId, other details to original message format.
 
-## Range Appending Algorithm
+# Range Appending Algorithm
 
 1. Get query for fetching between time range
 1. Get start and end time
@@ -146,7 +146,7 @@ a=b|c=d
 1. Normalize each message as above, without UUID
 1. Till end of iteration, add normalized message to hash.
 
-## TODOs
+# TODOs
 
 1. Ensure all systems are logically unified: ELK, Splunk, QRadar.
 1. The current problem is that all fields are not unified so we cannot easily move to another system.
