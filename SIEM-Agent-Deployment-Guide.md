@@ -13,10 +13,10 @@ We are currently assuming people go with Group Policy. Other known deployment me
 or only from within the portal: \
 https://customer-url-hardening.chainkit.com/download?key=clientId
     * We give a MSI file or EXE file. MSIs are preferred for group deployment.
-```
-msiexec /i "Setup-Chainkit-SIEM-20211201-598327853289057.msi" /quiet
-WRAPPED_ARGUMENTS="/SETUP_URL=http://customer-url-hardening.chainkit.com/download?key=clientId”
-```
+    ```
+    msiexec /i "Setup-Chainkit-SIEM-20211201-598327853289057.msi" /quiet
+    WRAPPED_ARGUMENTS="/SETUP_URL=http://customer-url-hardening.chainkit.com/download?key=clientId”
+    ```
     * Dotnet Service is created: Chainkit-SIEM-20211201-598327853289057
     * Start/Stop - Use EDR best practises
     * Admin Deployment
