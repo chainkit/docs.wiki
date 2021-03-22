@@ -15,6 +15,8 @@
 1. [Hash Specification](Hash-Specification)
 
 # What is Chainkit?
+Chainkit is a technology platform that verifies the integrity of any data, of any type in motion and at rest. It can be used to automate data integrity verification at multiple stages of the data lifecycle i.e. as data goes through multiple transformations in simple or complex pipelines. 
+
 # What problem does it solve?
 
 
