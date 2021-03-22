@@ -13,7 +13,7 @@
 
 # CodePipeline for Cloud - Introduction
 
-Unnamed are advanced consultants who work with AWS and customers for integration points. This is in general how their Deployment Architecture works. We wish to find out where and how we can integrate with them.
+There are consultants who work with AWS and customers for integration points. This is in general how their Deployment Architecture works. We wish to talk about how we can integrate with them.
 
 # Deployment Architecture
 
