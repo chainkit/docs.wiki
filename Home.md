@@ -1,7 +1,6 @@
 # Welcome to Chainkit
 
 1. [What is Chainkit?](#)
-1. [What is Chainkit for?](#)
 1. [What problem does it solve?](#)
 1. [Chainkit API Documentation](Chainkit-API)
 1. [Infrastructural Birds Eye Overview](Infrastructural-Birds-Eye-Overview)
@@ -14,6 +13,9 @@
     1. [SIEM Agent Deployment Guide](SIEM-Agent-Deployment-Guide)
     1. [Sentinel Plugin Scope](Sentinel-Plugin-Scope)
 1. [Hash Specification](Hash-Specification)
+
+# What is Chainkit?
+# What problem does it solve?
 
 
 
