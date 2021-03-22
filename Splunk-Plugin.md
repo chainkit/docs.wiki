@@ -1,8 +1,8 @@
-* Overall Flow
-* Input Configuration
-* How Plugin Works
-* How Plugin is Installed
-* How Plugin is Used
+* [Overall Flow](https://github.com/chainkit/docs/wiki/Splunk-Plugin#overall-flow)
+* [Input Configuration](https://github.com/chainkit/docs/wiki/Splunk-Plugin#input-configuration)
+* [How Plugin Works](https://github.com/chainkit/docs/wiki/Splunk-Plugin#how-plugin-works)
+* [How Plugin is Installed](https://github.com/chainkit/docs/wiki/Splunk-Plugin#how-plugin-is-installed)
+* [How Plugin is Used](https://github.com/chainkit/docs/wiki/Splunk-Plugin#how-plugin-is-meant-to-be-used-in-tcp-mode)
 
 
 # Overall Flow
