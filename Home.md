@@ -18,7 +18,7 @@
 Chainkit is a technology platform that verifies the integrity of any data, of any type in motion and at rest. It can be used to automate data integrity verification at multiple stages of the data lifecycle i.e. as data goes through multiple transformations in simple or complex pipelines. 
 
 # What problem does it solve?
-
+In most situations, data is implicitly trusted without explicit verification of its integrity, that is, there is no verification  that it is free from tampering, corruption or even errors. Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage. 
 
 
 
