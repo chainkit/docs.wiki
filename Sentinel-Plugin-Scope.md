@@ -8,12 +8,12 @@ use case.
 
 # Overview
 Azure Sentinel is basically: Connectors+Event Collection+Analytics. It’s a drop-in Microsoft replacement for Splunk.
-
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SentinelPlugin-overview.png)
 
 # Product Dos and Don'ts
 Sentinel isn’t meant to be opened up. It ingests data, but does not allow us to query from it. Here is how our product matrix looks like, from a very high level point of view.
 
-`image`
+![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SentinelPlugin-dosdonts.png)
 
 The REDs are the territory we do not want to get into, until things change with Microsoft. YELLOW, we can deal with it. GREEN is all us just us.
 
@@ -22,10 +22,10 @@ For the YELLOW, we use an Activity Logs - API in Azure to fetch data, like we do
 
 
 # Implementation Questions
-What’s our first customer in Azure Sentinel look like?
-What is their Data Source? Is it YELLOW, GREEN or RED?
-How much Data per Minute/Second/Hour?
-Dashboarding is all Sentinel. Can we do a PoC with that as well on our Data?
+* What’s our first customer in Azure Sentinel look like?
+* What is their Data Source? Is it YELLOW, GREEN or RED?
+* How much Data per Minute/Second/Hour?
+* Dashboarding is all Sentinel. Can we do a PoC with that as well on our Data?
 
 
 # Logstash and Futures
