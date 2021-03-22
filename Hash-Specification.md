@@ -58,7 +58,17 @@ Table of Contents
 | host (ELK) | localhost | |
 | message (ELK) | hello world | Raw message sent by Users |
 | port (ELK) | 60733 | |
-
+| uuid (ELK) | c19019fe-af24-456c-bd64-639898aa766b | Stamping the message before Register. Prevent duplicate messages. |
+| verified (ELK/Splunk) | true | A result of tampered detection |
+| earliest_time (Splunk) | 2020-10-13T22:45:00 | Time range from the given interval by user
+(Register/Verify runs in the given time range) |
+| latest_time (Splunk) | 2020-10-13T22:55:00 | Time range from the given interval by user
+(Register/Verify runs in the given time range) |
+| input_source (Splunk) | svr_reg01 | Name of input sources
+(Using for Splunk dashboard) |
+| query (Splunk) | search index="servers" | Search query for using Register/Verify |
+| running_script (Splunk) | 2020-10-13T23:07:44.977137-0700 | It is duplicated (_time field) |
+| export_logs (Splunk) | no_space | Options for handling data. |
 
 
 
