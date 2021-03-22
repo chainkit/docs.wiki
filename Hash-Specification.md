@@ -1,7 +1,7 @@
 This document describes how we currently hash data and harden it using Chainkit. It describes the current differences, and how we intend to unify it in all integrations going forward.
 
 Table of Contents
-* Logstash to ELK Messages
+* [Logstash to ELK Messages](https://github.com/chainkit/docs/wiki/Hash-Specification#logstash-to-elk-messages-individual)
 * Splunk to Splunk Messages
 * Description of Message Fields
 * Splunk Hashing Description
