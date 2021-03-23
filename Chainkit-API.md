@@ -104,19 +104,12 @@ Sample Register Workflow
     * This request gets a transaction hash from the transaction receipt after writing into the blockchain (ex: 'storage = public')
 
 # Verify API
-* Request format:
 
-    ```bash
-    GET https://api.chainkit.com/verify/{{entityId}}?hash={{hash}}&storage={{storage}}
-    ```
-
+* Verify a registered entity
     * Requires an Authorization: Bearer <token> header
     * Verifies whether or not hash is the same as the stored hash for that entity ID
     * Returns true if the submitted hash for that entity ID matches what was originally registered, or false if there is no match
     * Note: Some hash or digests will put reserved http characters in the hash, which will cause a parsing and validation error. To avoid this, you should urlencode the hash before passing it to the verify API. Reserved characters from RFC 2396 include: `; / ? : @ & = + $`, so if you think your hash might ever contain one of those characters, it's best (and just good practice) to urlencode it before sending it to our verify API.
-
-Sample Verify Workflow
-* Verify a hash matches the stored hash for an asset
     * Sample request
 
     ```bash
@@ -134,8 +127,7 @@ Sample Verify Workflow
 
 # BulkVerify API
 
-* GET /bulkVerify\
-    `https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public}`
+*  GET /bulkVerify
 
     * Requires an Authorization: Bearer <token> header
     * Requires queryParams: a list of assets, a list of assetIds (hash and assetId must be match) and storage
@@ -143,19 +135,18 @@ Sample Verify Workflow
     * Returns a list of boolean: true if the submitted hash for that entity ID matches what was originally registered in the storage, or false if there is no match in the storage. If the storage is not matched then returns 'there is no digital asset (6472310544002350978) registered against this public storage'
     * In DB, result = 1 if true, result = 0 if false, and result = 2 if the storage was wrong.
 
-# Sample Verify Workflow
-
 * Verify a hash matches the stored hash for an asset
     * Sample request
 
         ```bash
         curl -X GET \
-             'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'
+             'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assetIds={assetId1}&assetIds={assetId2}&storage={public} \
+             -H 'Authorization: Bearer tewr6867tre254123gerw...'
         ```
 
     * Sample response: 
 
-       ```true,false,true```
+       ```true,false```
  
     * In the sample, hash1 and asset id must be match. Users can obtain an asset id from Registration API.
     * The Header `Authorization: Bearer {{accessToken}}`  is the token for the authenticated the user attempting to verify the hash.
@@ -166,14 +157,14 @@ Sample Verify Workflow
 
 We're currently working with a number of early users to collect feedback and input for our audit logging features and roadmap. While we capture a tremendous amount of audit trail data, in this release, the API exposes minimal functionality and is essentially a raw export while we better understand the needs of our customers around audit trails. Please send feature suggestions and recommendations for our audit log roadmap to support@chainkit.com 
 
-* GET retrieveAccessLogs
-    * Requires an Authorization: Bearer <token> header
+* GET /logs
+    * Requires an `Authorization: Bearer {{accessToken}}` header
     * Returns all access logs, as a list of Access objects
 
 * Access, which has three fields:
     * assetId: The id of the asset that was the subject of this Access
     * timestamp: The timestamp, in milliseconds since the Unix epoch, that the Access was attempted at
-    * transactionHash: TransactionHash from the blockchain (only available for ethereum now)
+    * transactionHash: Transaction Hash from the blockchain
 
 Sample Audit Log API Workflow
 
@@ -196,6 +187,5 @@ Sample Audit Log API Workflow
     ]
     ```
 
-    transactionHash = null when storage is not public.
     * As of now, there are no parameters required but decoding the access token filter with the username and showing this user's results.
     * Failed accesses are flushed to the blockchain immediately. Successful requests are batched and flushed to the blockchain when either enough successful access attempts have accumulated or a defined amount of time has elapsed (currently one minute)
