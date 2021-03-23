@@ -27,7 +27,11 @@ curl -s -X POST https://api.chainkit.com/token -H \
   * Sample response contains JSON with the JWT you'll use for requests to the register and verify apis
 
 ```json
-{"expiresIn":"3600","accessToken":"eyJraWQiOiJ6emTux-tYgMzhYwHttvfw","refreshToken":"eyJjdHkiOiJKV1QixZRMd6-k06ryD8wRC0Q8.cIQCg6BpmFIhSIoT-ubOTg"}
+{
+    "expiresIn":"3600",
+    "accessToken":"eyJraWQiOiJ6emTux-tYgMzhYwHttvfw",
+    "refreshToken":"eyJjdHkiOiJKV1QixZRMd6-k06ryD8wRC0Q8.cIQCg6BpmFIhSIoT-ubOTg"
+}
 ```
 
 # Register API
