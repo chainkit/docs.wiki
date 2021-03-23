@@ -52,7 +52,8 @@ Sample Register Workflow
 
     ```bash
      curl -X POST https://api.chainkit.com/register \
-          -H 'Authorization: Bearer tewr6867tre254123gerw...' -d { 'hash' : 'alskdjflaskdf32323', 'storage' : 'private' }
+          -H 'Authorization: Bearer tewr6867tre254123gerw...' \
+          -d { 'hash' : 'alskdjflaskdf32323', 'storage' : 'private' }
     ```
 
     Sample response:
