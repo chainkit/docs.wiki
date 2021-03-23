@@ -79,7 +79,7 @@ Hash string of json or xml
 ## Oneshot Mode/Export Mode
 We export all logs. Then, we read event by event and store/sort all events in the list. Convert this list to String and hash it.
 
-```
+```json
 {
 		 "_bkt":"servers~4~27481611-AA86-4E38-9A08-11D1763A097B", 
 		 "_cd":"4:986060", 
@@ -120,8 +120,94 @@ Cisco SNMP Polling event ",
 ## Blocking Mode
 Export this xml at once. Convert XML to String and hash it.
 
-```
-"<?xml version='1.0' encoding='UTF-8'?>\\n<results preview='0'>\\n<meta>\\n<fieldOrder>\\n<field>_bkt</field>\\n<field>_cd</field>\\n<field>_indextime</field>\\n<field>_raw</field>\\n<field>_serial</field>\\n<field>_si</field>\\n<field>_sourcetype</field>\\n<field>_time</field>\\n<field>host</field>\\n<field>index</field>\\n<field>linecount</field>\\n<field>source</field>\\n<field>sourcetype</field>\\n<field>splunk_server</field>\\n</fieldOrder>\\n</meta>\\n\\t<result offset='0'>\\n\\t\\t<field k='_bkt'>\\n\\t\\t\\t<value><text>servers~4~27481611-AA86-4E38-9A08-11D1763A097B</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_cd'>\\n\\t\\t\\t<value><text>4:982730</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_indextime'>\\n\\t\\t\\t<value><text>1602811558</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_raw'><v xml:space='preserve' trunc='0'> Sub web event PayPal \\nCisco SNMP Polling event \\n Sub web event Compliance \\nCisco SNMP Polling event </v></field>\\n\\t\\t<field k='_serial'>\\n\\t\\t\\t<value><text>0</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_si'>\\n\\t\\t\\t<value><text>ip-172-31-47-29.us-east-2.compute.internal</text></value>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_sourcetype'>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='_time'>\\n\\t\\t\\t<value><text>2020-10-15T18:25:57.000-07:00</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='host'>\\n\\t\\t\\t<value><text>server01</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='index'>\\n\\t\\t\\t<value><text>servers</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='linecount'>\\n\\t\\t\\t<value><text>4</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='source'>\\n\\t\\t\\t<value><text>/tmp/main/main.txt</text></value>\\n\\t\\t</field>\\n\\t\\t<field k='sourcetype'>\\n\\t\\t\\t<value>"
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<results preview="0">
+   <meta>
+      <fieldOrder>
+         <field>_bkt</field>
+         <field>_cd</field>
+         <field>_indextime</field>
+         <field>_raw</field>
+         <field>_serial</field>
+         <field>_si</field>
+         <field>_sourcetype</field>
+         <field>_time</field>
+         <field>host</field>
+         <field>index</field>
+         <field>linecount</field>
+         <field>source</field>
+         <field>sourcetype</field>
+         <field>splunk_server</field>
+      </fieldOrder>
+   </meta>
+   <result offset="0">
+      <field k="_bkt">
+         <value>
+            <text>servers~4~27481611-AA86-4E38-9A08-11D1763A097B</text>
+         </value>
+      </field>
+      <field k="_cd">
+         <value>
+            <text>4:982730</text>
+         </value>
+      </field>
+      <field k="_indextime">
+         <value>
+            <text>1602811558</text>
+         </value>
+      </field>
+      <field k="_raw">
+         <v xml:space="preserve" trunc="0"> Sub web event PayPal
+Cisco SNMP Polling event
+ Sub web event Compliance
+Cisco SNMP Polling event </v>
+      </field>
+      <field k="_serial">
+         <value>
+            <text>0</text>
+         </value>
+      </field>
+      <field k="_si">
+         <value>
+            <text>ip-172-31-47-29.us-east-2.compute.internal</text>
+         </value>
+         <value>
+            <text>servers</text>
+         </value>
+      </field>
+      <field k="_sourcetype">
+         <value>
+            <text>servers</text>
+         </value>
+      </field>
+      <field k="_time">
+         <value>
+            <text>2020-10-15T18:25:57.000-07:00</text>
+         </value>
+      </field>
+      <field k="host">
+         <value>
+            <text>server01</text>
+         </value>
+      </field>
+      <field k="index">
+         <value>
+            <text>servers</text>
+         </value>
+      </field>
+      <field k="linecount">
+         <value>
+            <text>4</text>
+         </value>
+      </field>
+      <field k="source">
+         <value>
+            <text>/tmp/main/main.txt</text>
+         </value>
+      </field>
+   </result>
+</results>
 ```
 
 # QRadar Format
