@@ -47,13 +47,18 @@ NOTE: The ETH test net is very slow due to high traffic, and we strongly recomme
 
 Sample Register Workflow
 * Register a digital entity
+
     Sample request:
 
     ```bash
-     curl -X POST https://api.chainkit.com/register -H 'Authorization: Bearer tewr6867tre254123gerw...' -d { 'hash' : 'alskdjflaskdf32323', 'storage' : 'private' }
-   ```
+     curl -X POST https://api.chainkit.com/register \
+          -H 'Authorization: Bearer tewr6867tre254123gerw...' -d { 'hash' : 'alskdjflaskdf32323', 'storage' : 'private' }
+    ```
 
-    Sample response: `1521192881643`\
+    Sample response:
+
+    `1521192881643`
+
     * The path parameter is the hash to register
     * The response is the asset id assigned to that hash
     * This request gets a transaction hash from the transaction receipt after writing into the ether blockchain ('storage = public')
@@ -119,15 +124,21 @@ Sample Verify Workflow
 # Sample Verify Workflow
 
 * Verify a hash matches the stored hash for an asset
-    * Sample request\
-    `curl -X GET \ 'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'`
+    * Sample request
 
-    * Sample response: true,false,true 
+        ```bash
+        curl -X GET \
+             'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assets={hash3}&assetIds={assetId1}&assetIds={assetId2}&assetIds={assetId3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'
+        ```
+
+    * Sample response: 
+
+       ```true,false,true```
+ 
     * In the sample, hash1 and asset id must be match. Users can obtain an asset id from Registration API.
-    * The Header Authorization: Bearer {{accessToken}}  is the token for the authenticated the user attempting to verify the hash.
+    * The Header `Authorization: Bearer {{accessToken}}`  is the token for the authenticated the user attempting to verify the hash.
     * If the provided user has appropriate permissions on an access policy for the provided asset and the provided hash matches the stored hash for the provided asset, returns **true**
     * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns **false**
-
 
 # Audit Logs
 
