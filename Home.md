@@ -21,6 +21,7 @@ Chainkit is a technology platform that verifies the integrity of any data, of an
 # What problem does it solve?
 In most situations, data is implicitly trusted without explicit verification of its integrity, that is, there is no verification that it is free from tampering, corruption or even errors, leading to data breaches from cyber attacks. 
 
+## Threats Against Data Integrity
 With the increasing frequency and severity of cyber attacks, the gap in safeguarding data integrity is becoming a larger problem. This challenge was recognized by the National Institute of Standards and Technology (NIST) in their published practice papers specifically addressing data integrity (SP 1800-11, 25, 26) defined in [Securing Data Integrity Against Ransomware Attacks](https://nvlpubs.nist.gov/nistpubs/cswp/NIST.CSWP.10012020-draft.pdf) as:
 
 `“the property that data has not been changed, destroyed, or lost in an unauthorized or accidental manner.”` 
@@ -32,6 +33,9 @@ The overview whitepaper identifies the following data integrity threats:
 * bugs
 * human error
 * and others
+
+## Unchecked Privilege Escalation
+`insert paragraph here`
 
 Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage - enabling users to guard against threats that compromise data integrity throughout the entire data lifecycle. 
 
