@@ -3,7 +3,9 @@
 1. [What is Chainkit?](#)
 1. [What problem does it solve?](https://github.com/chainkit/docs/wiki#what-problem-does-it-solve)
 1. [Chainkit API Documentation](Chainkit-API)
-1. [Infrastructural Birds Eye Overview](Infrastructural-Birds-Eye-Overview)
+1. Architecture and Specifications
+    1. [Infrastructural Birds Eye Overview](Infrastructural-Birds-Eye-Overview)
+    1. [Hash Specification](Hash-Specification)
 1. Integrations
     1. [Code Pipeline Integrations](Code-Pipeline-Integrations)
     1. [SIFT Chainkit Integration](SIFT--Chainkit-Integration)
@@ -12,7 +14,6 @@
 1. Deployment Guides
     1. [SIEM Agent Deployment Guide](SIEM-Agent-Deployment-Guide)
     1. [Sentinel Plugin Scope](Sentinel-Plugin-Scope)
-1. [Hash Specification](Hash-Specification)
 
 # What is Chainkit?
 Chainkit is a technology platform that verifies the integrity of any data, of any type in motion and at rest. It can be used to automate data integrity verification at multiple stages of the data lifecycle i.e. as data goes through multiple transformations in simple or complex pipelines. 
