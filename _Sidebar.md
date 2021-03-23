@@ -8,6 +8,6 @@ White Papers
 * [Chainkit for ELK](https://chainkit.com/elk)
 
 Blog
-* [How to: harden your Git repo](#)
+* [How to: harden your Git repo](https://chainkit.com/blog/how-we-hacker-proof-our-git-repos-using-chainkit)
 * [How to: cloud to air-gapped](https://chainkit.com/blog/from-cloud-native-to-on-premise-air-gapped-environments)
 
