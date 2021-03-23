@@ -37,6 +37,19 @@ The overview whitepaper identifies the following data integrity threats:
 ## Unchecked Privilege Escalation
 `insert paragraph here`
 
+## Proper Audit Trails
+`insert paragraph here`
+
+## Compliance to the letter of the law
+`insert paragraph here`
+
+## Real-time Threat Detection
+`insert paragraph here`
+
+## Automation
+`insert paragraph here`
+
+## The bottom line
 Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage - enabling users to guard against threats that compromise data integrity throughout the entire data lifecycle. 
 
 
