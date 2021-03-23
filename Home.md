@@ -28,7 +28,7 @@ With the increasing frequency and severity of cyber attacks, the gap in safeguar
 * human error
 * and others
 
-Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage. 
+Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage - enabling users to guard against threats that compromise data integrity throughout the entire data lifecycle. 
 
 
 
