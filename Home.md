@@ -1,7 +1,7 @@
 # Welcome to Chainkit
 
 1. [What is Chainkit?](#)
-1. [What problem does it solve?](#)
+1. [What problem does it solve?](https://github.com/chainkit/docs/wiki#what-problem-does-it-solve)
 1. [Chainkit API Documentation](Chainkit-API)
 1. [Infrastructural Birds Eye Overview](Infrastructural-Birds-Eye-Overview)
 1. Integrations
