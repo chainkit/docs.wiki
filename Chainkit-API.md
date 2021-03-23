@@ -80,35 +80,50 @@ Sample Register Workflow
             * List of assets(this is a list of the crypto hash of your data that you wish to register)
             * storage -- not multi chain supported, so use only one storage type.\
             NOTE: The ETH test net is very slow due to high traffic.
-            * Example:\
-            assets={hash1}&assets={hash2}&assets={hash3}&storage={public}
+            * Example:
+            `assets={hash1}&assets={hash2}&assets={hash3}&storage={public}`
     * Returns a list of an entity id for the registered hash immediately. Transaction hash in dynamoDB will be updated after transactions go through
         * Tip: Do not lose this entity Ids, we recommend storing it along with the metadata of your file or data that you hashed and registered. You'll use this entity Id and a fresh version of the hash to verify the data later.
 
 Sample Register Workflow
-* Register a digital entity\
-    Sample request:\
-    `curl -X POST https://api.chainkit.com/bulkRegister?assets={$hash1}&assets={$hash2}&assets={$hash3}&storage={public} -H 'Authorization: Bearer tewr6867tre254123gerw...'`\
+* Register a digital entity
 
-    Sample response: `6472310544002350978 5649110910991902369 6058080910136885651`
+    Sample request:
+
+    ```bash
+    curl -X POST \
+    https://api.chainkit.com/bulkRegister?assets={$hash1}&assets={$hash2}&assets={$hash3}&storage={public} \
+    -H 'Authorization: Bearer tewr6867tre254123gerw...'
+    ```
+
+    Sample response: 
+
+    ```6472310544002350978,5649110910991902369,6058080910136885651```
+
     * The response is a list of the asset ids assigned to that hash
     * This request gets a transaction hash from the transaction receipt after writing into the blockchain (ex: 'storage = public')
 
-
 # Verify API
-* Request format:\
-    `GET https://api.chainkit.com/verify/{{entityId}}?hash={{hash}}&storage={{storage}}`
+* Request format:
+
+    ```bash
+    GET https://api.chainkit.com/verify/{{entityId}}?hash={{hash}}&storage={{storage}}
+    ```
 
     * Requires an Authorization: Bearer <token> header
     * Verifies whether or not hash is the same as the stored hash for that entity ID
     * Returns true if the submitted hash for that entity ID matches what was originally registered, or false if there is no match
-    * Note: Some hash or digests will put reserved http characters in the hash, which will cause a parsing and validation error. To avoid this, you should urlencode the hash before passing it to the verify API. Reserved characters from RFC 2396 include: ; / ? : @ & = + $, so if you think your hash might ever contain one of those characters, it's best (and just good practice) to urlencode it before sending it to our verify API.
+    * Note: Some hash or digests will put reserved http characters in the hash, which will cause a parsing and validation error. To avoid this, you should urlencode the hash before passing it to the verify API. Reserved characters from RFC 2396 include: `; / ? : @ & = + $`, so if you think your hash might ever contain one of those characters, it's best (and just good practice) to urlencode it before sending it to our verify API.
 
 Sample Verify Workflow
 * Verify a hash matches the stored hash for an asset
-    * Sample request\
-    `curl -X GET \ 'https://api.chainkit.com/verify/1521192881643?hash=123AB4DF&storage=private' \
--H  'Authorization: Bearer tewr6867tre254123gerw'`
+    * Sample request
+
+    ```bash
+       curl -X GET \
+       'https://api.chainkit.com/verify/1521192881643?hash=123AB4DF&storage=private' \
+       -H 'Authorization: Bearer tewr6867tre254123gerw'
+   ```
     * Sample response: `true`
     * The path parameter “1521192881643” in this example is the entity id of the asset to verify
     * The query parameter hash is the value of the hash to verify against the originally stored hash for the provided asset id
