@@ -1,5 +1,5 @@
 See it in action
-* [Schedule demo or POC](https://chainkit.com/schedule-demo)
+* [Schedule demo or proof-of-concept](https://chainkit.com/schedule-demo)
 
 White Papers
 * [Tech platform overview](https://chainkit.com/xim-whitepaper)
