@@ -57,7 +57,9 @@ Sample Register Workflow
 
     Sample response:
 
-    `1521192881643`
+    ```json
+    {"assetId":"6146776795971847947"}
+    ```
 
     * The path parameter is the hash to register
     * The response is the asset id assigned to that hash
