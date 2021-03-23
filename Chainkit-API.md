@@ -145,17 +145,23 @@ We're currently working with a number of early users to collect feedback and inp
 Sample Audit Log API Workflow
 
 * Sample request\
-    `curl -X GET \
-  https://api.chainkit.com/logs -H 'Authorization: Bearer tewr6867tre254123gerw'`
+  
+
+```bash
+curl -X GET \
+  https://api.chainkit.com/logs -H 'Authorization: Bearer tewr6867tre254123gerw'
+```
 
     * Sample response\
-`[`
-	`{`
-`"assetId":"6747513168428382018",`
-`"transactionHash":"0x4f05b0a83493d0cfdf7cc60b04661fdc3a6b6f1de00901908b299ccf102abbcd",`
-`"Timestamp":"1556926744798"`
-`}`
-`]`
+```json
+[
+{
+"assetId":"6747513168428382018",
+"transactionHash":"0x4f05b0a83493d0cfdf7cc60b04661fdc3a6b6f1de00901908b299ccf102abbcd",
+"Timestamp":"1556926744798"
+}
+]
+```
 
     transactionHash = null when storage is not public.
     * As of now, there are no parameters required but decoding the access token filter with the username and showing this user's results.
