@@ -3,7 +3,7 @@ See it in action
 
 White Papers
 * [Tech platform overview](https://chainkit.com/xim-whitepaper)
-* [Chains of Custody Primer](#)
+* [Chains of Custody Primer](https://drive.google.com/file/d/1uqZo7r9SJszIW3Nn8LKGEROtb9woAFEo/view?usp=sharing)
 * [Chainkit for Splunk](#)
 * [Chainkit for ELK](#)
 
