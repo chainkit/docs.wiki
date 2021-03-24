@@ -6,7 +6,7 @@ Chainkit uses JSON Web Tokens (JWT), and you'll authenticate to our token API wi
 * Create a token for the user that will be passed in to register, verify, and audit trail API calls
 * Creating a token requires a POST to the /token endpoint with JSON in the body containing your username and password 
 
-* POST users/tokens
+* POST /token
     * Requires username and password
     * Requires password (either plain text or  encoded -- in this doc we'll show plain text but STRONGLY suggest you 
 do not pass plain text production passwords)
