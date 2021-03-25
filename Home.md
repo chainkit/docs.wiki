@@ -21,8 +21,8 @@ For example, objective verification at any granularity of CI/CD dependencies, bu
 Each verified code or data transformation forms a link in a limitless objectively verifiable, tamper-evident chain of trust.
 
 # What problem does it solve?
-Encryption at rest or in motion is not enough to protect code or data. Malicious insiders or cyber attackers routinely obtain root/Admin escalated privileges, including over soft encryption keys on all compromised hosts/endpoints in a code or data pipeline. Root/Admin privileges empower malicious tampering of encrypted or native code and data, as well as coverup/cleanup of all indicators (logs or audit trails) or artifacts involved. 
-Without explicit objective verification of code and data, implicit trust and assumed integrity results in fraud, tampering, corruption, undetected espionage and only post-mortem awareness of cyber attacks.
+Digital Trust. Because encryption at rest or in motion is not enough to protect code or data. Malicious insiders or cyber attackers routinely obtain root/Admin escalated privileges, including over soft encryption keys on all compromised hosts/endpoints in a code or data pipeline. Root/Admin privileges empower malicious tampering of encrypted or native code and data, as well as coverup/cleanup of all indicators (logs or audit trails) or artifacts involved. 
+Without explicit objective verification of code and data, implicit trust and assumed integrity results in tampering, fraud, corruption, undetected espionage and only post-mortem awareness of cyber attacks such as Ransomware.
 
 ## Threats Against Data Integrity
 With the increasing frequency and severity of cyber attacks, the gap in safeguarding data integrity is becoming a larger problem. This challenge was recognized by the National Institute of Standards and Technology (NIST) in their published practice papers specifically addressing data integrity (SP 1800-11, 25, 26) defined in [Securing Data Integrity Against Ransomware Attacks](https://nvlpubs.nist.gov/nistpubs/cswp/NIST.CSWP.10012020-draft.pdf) as:
