@@ -3,7 +3,7 @@ integration.
 
 * [Overview](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#overview)
 * [Product Dos and Don'ts](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#product-dos-and-donts)
-* [Implementation Questions](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#implementation-questions)
+* [Capacity Planning Considerations](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#capacity-planning-considerations)
 * [Customer Requirements](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#customer-requirements)
 
 # Overview
