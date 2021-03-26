@@ -24,8 +24,8 @@ Each verified code or data transformation forms a link in a limitless objectivel
 Digital Trust. Because encryption at rest or in motion is not enough to protect code or data. Malicious insiders or cyber attackers routinely obtain root/Admin escalated privileges, including full control of soft encryption keys on all compromised hosts/endpoints in a code or data pipeline. Undetected [Monkey in the Middle](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks ensue. Root/Admin privileges empower malicious access to, or tampering of encrypted or native code and data. Finally, this abuse usually ends with undetected coverup/cleanup of all indicators (logs or audit trails) and artifacts involved. 
 Without explicit objective verification of code and data, implicit trust and assumed integrity results in tampering, fraud, corruption, undetected espionage and only post-mortem awareness of cyber attacks such as Ransomware.
 
-## Threats Against Data Integrity
-With the increasing frequency and severity of cyber attacks, the gap in safeguarding data integrity is becoming a larger problem. This challenge was recognized by the National Institute of Standards and Technology (NIST) in their 2020 special publications on Data Security, focused specifically on data integrity (SP 1800-11, 25, 26) defined in [Securing Data Integrity Against Ransomware Attacks](https://www.nccoe.nist.gov/projects/building-blocks/data-security) as:
+## Threats Against Data Integrity - Ransomware
+With the increasing frequency and severity of cyber attacks, the gap in safeguarding data integrity is becoming a larger problem. This challenge was recognized by the National Institute of Standards and Technology (NIST) in their 2020 special publications on data security, focused specifically on data integrity (SP 1800-11, 25, 26) defined in [Securing Data Integrity Against Ransomware Attacks](https://www.nccoe.nist.gov/projects/building-blocks/data-security) as:
 
 `“the property that data has not been changed, destroyed, or lost in an unauthorized or accidental manner.”` 
 
