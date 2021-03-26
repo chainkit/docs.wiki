@@ -53,7 +53,4 @@ It's not the crime, it's the cover up! Cyber attack/kill chain steps often inclu
 Unlike confidentiality (via encryption, authentication & authorization, data loss prevention, ...) and availability (snapshots, backups, archives, ...) in the big data and cloud era, integrity of streaming apps (SaaS) and data sets across multiple transformations, has not been automated. Chainkit's [eXtended Integrity Monitoring (XIM)](https://chainkit.com/xim-whitepaper) automates previously manual security and privacy integrity compensating controls.
 
 ## The bottom line
-Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage - enabling users to guard against threats that compromise data integrity throughout the entire data lifecycle. 
-
-
-
+Throughout entire lifecycles, Chainkit delivers objectively provable integrity to developers, operators and security teams of code and data for any app. Users benefit from simple transparency for app and data provenance and lineage. Cyber attackers climb further up the [pyramid of pain](https://www.google.com/search?q=pyramid+of+pain), increasing their costs to attack you and your users, reducing your cyber risk.
