@@ -1,3 +1,6 @@
+Get started
+* [Chainkit CLI](https://github.com/chainkit/docs/wiki/CKCLI-Get-Started)
+
 See it in action
 * [Schedule demo or proof-of-concept](https://chainkit.com/schedule-demo)
 
