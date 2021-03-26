@@ -13,11 +13,11 @@
 
 # CodePipeline for Cloud - Introduction
 
-There are consultants who work with AWS and customers for integration points. This is in general how their Deployment Architecture works. We wish to talk about how we can integrate with them.
+We support CLI and API integration options for end-end DevSecOps pipelines.
 
 # Deployment Architecture
 
-Here is an example of a deployment, where we can look for places to integrate:
+A common deployment sample, where the Chainkit CLI can be added to register and verify each step to form links in a Chain of Custody:
 ![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineIntegrations-deploymentArchitecture.png)
 
 # Identified Places for Chains of Custody
