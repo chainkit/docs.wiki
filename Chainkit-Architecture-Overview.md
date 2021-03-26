@@ -25,6 +25,6 @@
 # Hyperledger
 ## Architecture Diagram
 ![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-hyperledgerFabric.png)
-# Cloud Regions Across the Globe
+# Supported AWS Cloud Regions Across the Globe
 ![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-cloudRegions.png)
 
