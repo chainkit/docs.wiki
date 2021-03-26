@@ -8,8 +8,8 @@
     1. [Hash Specification](Hash-Specification)
 1. Integrations
     1. [Code Pipeline Integrations](Code-Pipeline-Integrations)
-    1. [SIFT Chainkit Integration](SIFT--Chainkit-Integration)
-    1. [Splunk Plugin](Splunk-Plugin)
+    1. [SANS SIFT Chainkit Integration for DFIR](SIFT--Chainkit-Integration)
+    1. [Splunk SIEM Plugin](Splunk-Plugin)
     1. [Windows Agent Integration](Windows-Agent-Integration)
 1. Deployment Guides
     1. [SIEM Agent Deployment Guide](SIEM-Agent-Deployment-Guide)
