@@ -38,7 +38,7 @@ The overview whitepaper identifies the following data integrity threats:
 * and others
 
 ## Unchecked Privilege Escalation
-Privileged Access Management (PAM) cyber security solutions managed and protect the credentials of root/Admin accounts. However, [GoldenSAML](https://www.splunk.com/en_us/blog/security/a-golden-saml-journey-solarwinds-continued.html) and similar techniques now bypass authentication and 2FA/MFA of privileged accounts. Resulting damage of root/Admin tokens/Tickets remains unchecked and undetected without automated integrity monitoring of code and data.
+Privileged Access Management (PAM) cyber security solutions manage and protect the credentials of root/Admin accounts. However, [GoldenSAML](https://www.splunk.com/en_us/blog/security/a-golden-saml-journey-solarwinds-continued.html) and similar techniques now bypass authentication and 2FA/MFA of privileged accounts. Resulting damage of root/Admin tokens/Tickets remains unchecked and undetected without automated integrity monitoring of code and data.
 
 ## Proper Audit Trails
 `insert paragraph here`
