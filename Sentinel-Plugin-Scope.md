@@ -4,7 +4,7 @@ integration.
 * [Overview](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#overview)
 * [Product Dos and Don'ts](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#product-dos-and-donts)
 * [Capacity Planning Considerations](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#capacity-planning-considerations)
-* [Customer Requirements](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#customer-requirements)
+* [Logstash and other futures](https://github.com/chainkit/docs/wiki/Sentinel-Plugin-Scope#logstash-and-futures)
 
 # Overview
 Azure Sentinel is basically: Connectors+Event Collection+Analytics. It’s a drop-in Microsoft replacement for Splunk.
