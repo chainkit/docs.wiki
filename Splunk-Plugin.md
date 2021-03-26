@@ -19,10 +19,11 @@
 
 # How Plugin is Installed
 
-1. User gets a zip file and installs the  plugin.
-1. User configures plugin in Splunk UI, enters their ChainKit Information
-1. User tells plugin, listen for events on Index
-1. Plugin is ready and hardening data to destination Index
+1. Admin downloads Chainkit add-on from [SplunkBase](https://splunkbase.splunk.com/apps/#/search/chainkit/).
+1. OR Admin downloads zip file from secure Chainkit subdomain and installs the add-on
+1. Admin configures plugin in Splunk UI, enters their ChainKit Information
+1. Admin tells plugin, listen for events on Index
+1. Plugin is ready for User hardening of data to destination Index
 
 # How Plugin is meant to be Used in TCP mode
 
