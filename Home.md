@@ -21,7 +21,7 @@ For example, objective verification at any granularity of CI/CD dependencies, bu
 Each verified code or data transformation forms a link in a limitless objectively verifiable, tamper-evident chain of trust.
 
 # What problem does it solve?
-Digital Trust. Because encryption at rest or in motion is not enough to protect code or data. Malicious insiders or cyber attackers routinely obtain root/Admin escalated privileges, including over soft encryption keys on all compromised hosts/endpoints in a code or data pipeline. Undetected [Monkey in the Middle](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks ensue. Root/Admin privileges empower malicious access to, or tampering of encrypted or native code and data. Finally, this abuse usually ends with undetected coverup/cleanup of all indicators (logs or audit trails) and artifacts involved. 
+Digital Trust. Because encryption at rest or in motion is not enough to protect code or data. Malicious insiders or cyber attackers routinely obtain root/Admin escalated privileges, including full control of soft encryption keys on all compromised hosts/endpoints in a code or data pipeline. Undetected [Monkey in the Middle](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) attacks ensue. Root/Admin privileges empower malicious access to, or tampering of encrypted or native code and data. Finally, this abuse usually ends with undetected coverup/cleanup of all indicators (logs or audit trails) and artifacts involved. 
 Without explicit objective verification of code and data, implicit trust and assumed integrity results in tampering, fraud, corruption, undetected espionage and only post-mortem awareness of cyber attacks such as Ransomware.
 
 ## Threats Against Data Integrity
