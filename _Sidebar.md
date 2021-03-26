@@ -1,4 +1,4 @@
-Chainkit CLI
+Chainkit Command Line Interface
 * [Get started](https://github.com/chainkit/docs/wiki/CKCLI-Get-Started)
 * [CLI repo](https://github.com/chainkit/ckcli)
 * [How to: harden your Git repo](https://chainkit.com/blog/how-we-hacker-proof-our-git-repos-using-chainkit)
