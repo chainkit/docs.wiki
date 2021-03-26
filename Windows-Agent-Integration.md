@@ -3,7 +3,7 @@
 
 # Description of Components
 
-**Source** - Often referred to as the source of truth, the data to be hardened.The data which could be emails, file attributes, ownership records, secrets, inode information and in general anything that requires a chain of custody.
+**Source** - Often referred to as the source of truth, the data to be hardened. The data in question could be emails, file (attributes), ownership records, secrets, inode information and in general anything that requires a chain of custody.
 
 **Input/Mapper** - Often used to read from a given source and generate data in an events form, as opposed to a monolithic blob on disk.
 
