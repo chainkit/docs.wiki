@@ -12,7 +12,7 @@
     1. [Splunk SIEM Plugin](Splunk-Plugin)
     1. [Windows Agent Integration](Windows-Agent-Integration)
 1. Deployment Guides
-    1. [SIEM Agent Deployment Guide](SIEM-Agent-Deployment-Guide)
+    1. [SIEM Agent Deployment Guide (Windows)](SIEM-Agent-Deployment-Guide)
     1. [Sentinel Plugin Scope](Sentinel-Plugin-Scope)
 
 # What is Chainkit?
