@@ -234,7 +234,7 @@ a=b|c=d
 
 # TODOs
 
-1. Ensure all systems are logically unified: Asure Sentinel, ELK, QRadar, Splunk
+1. Ensure all systems are logically unified: Azure Sentinel, ELK, QRadar, Splunk
 1. Unify format for all fields are so we can easily verify any log to any SIEM
 1. Add a field for the hash algorithm. If unspecified, we use SHA-256. We also support strong hash algorithms. E.g.: SHA-2048, HMAC-SHA256 (with key from user), SHA3, SHA5, ssdeep (fuzzy hashing)
 1. Ensure we do UUID based stamping to avoid replays
