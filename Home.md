@@ -16,7 +16,7 @@
     1. [Sentinel Plugin Scope](Sentinel-Plugin-Scope)
 
 # What is Chainkit?
-Chainkit is a technology platform that verifies the integrity of code and data, of any type in motion and at rest. That code and data can be processed through multiple transformations in simple or complex pipelines. Chainkit automates objective integrity verification at multiple stages and throughout multiple transformations of each respective lifecycle.
+Chainkit is a service (PaaS & SaaS) platform that verifies the integrity of code and data, of any type in motion and at rest. That code and data can be processed through multiple transformations in simple or complex pipelines. Chainkit automates objective integrity verification at multiple stages and throughout multiple transformations of each respective lifecycle.
 For example, objective verification at any granularity of CI/CD dependencies, builds, artifacts, packaging, distribution and app runtime integrity. Or data transformed from an s3 bucket to be analyzed on Snowflake, then transformed again before visualization on Tableau.
 Each verified code or data transformation forms a link in a limitless objectively verifiable, tamper-evident chain of trust.
 
