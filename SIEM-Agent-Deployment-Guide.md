@@ -1,13 +1,14 @@
-# Most Popular Deployment Tool for Admins
+# Most Popular Deployment Tool option for Admins
 
-We are currently assuming people go with Group Policy. Other known deployment methods are ServiceNow and JAMF.
+We currently assume Windows Admins prefer the Group Policy deployment option. Future supported deployment options include ServiceNow and JAMF.
 
 ## Deployment Process
 
-1. The admin sets up a SIEM. Sentinel or Splunk or ELK or QRadar
-1. They set up a ChainKit account through Portal. (Portal Screenshots from Anu/Jay)
-1. They get a private endpoint for downloading hardened configurations and this is used to glue siem and agent policies. They also get a clientKey which is secret and only shown to the administrator.
-1. How are they installing? First, a Smoke Test / Tryout.
+1. Admin sets up a SIEM. Azure Sentinel, ELK, QRadar or Splunk
+1. They set up a ChainKit account through their Portal.
+1. From their secure portal, they get a private endpoint for downloading hardened configurations. This is used to glue SIEM and Agent policies. They also get a clientKey which is secret and only shown to the administrator.
+
+1. First, a Smoke Test / Tryout.
     * Smoke Test/Tryout\
     Download agent from https://download.chainkit.com/ \
 or only from within the portal: \
@@ -22,7 +23,8 @@ https://customer-url-hardening.chainkit.com/download?key=clientId
     * Admin Deployment
         * Setup Group Policy running MSIExec \
         A sample guide for MSIExec is here: [Deploy Lansweeper Agent](https://ethanthekiwi.wordpress.com/2020/04/25/deploy-lansweeper-agent-with-an-msi-and-group-policy/)
-1. How does the update/patch process work?
+
+1. Mass deployment/update/patch process:
     * Admin downloads new Chainkit-SIEM-20220401-fabcde3522523532.msi
     * Setup Group Policy to Stop Service
     * Run    
