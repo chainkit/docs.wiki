@@ -4,7 +4,7 @@
 1. [What problem does it solve?](https://github.com/chainkit/docs/wiki#what-problem-does-it-solve)
 1. [Chainkit API Documentation](Chainkit-API)
 1. Architecture and Specifications
-    1. [Infrastructural Birds Eye Overview](Infrastructural-Birds-Eye-Overview)
+    1. [Infrastructural Birds Eye Overview](Chainkit-Architecture-Overview)
     1. [Hash Specification](Hash-Specification)
 1. Integrations
     1. [Code Pipeline Integrations](Code-Pipeline-Integrations)
