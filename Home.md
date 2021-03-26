@@ -38,19 +38,19 @@ The overview whitepaper identifies the following data integrity threats:
 * and others
 
 ## Unchecked Privilege Escalation
-Privileged Access Management (PAM) cyber security solutions manage and protect the credentials of root/Admin accounts. However, [GoldenSAML](https://www.splunk.com/en_us/blog/security/a-golden-saml-journey-solarwinds-continued.html) and similar techniques now bypass authentication and 2FA/MFA of privileged accounts. Resulting damage of root/Admin tokens/Tickets remains unchecked and undetected without automated integrity monitoring of code and data.
+Privileged Access Management (PAM) cyber security solutions manage and protect the credentials of root/Admin accounts. However, [GoldenSAML](https://www.splunk.com/en_us/blog/security/a-golden-saml-journey-solarwinds-continued.html) and similar techniques now bypass authentication and 2FA/MFA of privileged accounts. The resulting damage from abused root/Admin tokens/Tickets remains unchecked and undetected without automated integrity monitoring of code and data.
 
 ## Proper Audit Trails
-`insert paragraph here`
+Any database, data (log) stream, telemetry, static file, bucket or object can automatically be converted to a legally admissible, forensic-grade, objectively provable audit trail.
 
 ## Compliance to the letter of the law
-`insert paragraph here`
+Resulting audit trails are compatible with all common compliance requirements, including FedRAMP, ISO, HIPAA/HiTRUST, NIST, PCI, SOC and others.
 
 ## Real-time Threat Detection
-`insert paragraph here`
+It's not the crime, it's the cover up! Cyber attack/kill chain steps often include 'cleanup' phases which delay incident response and obstruct forensic investigations. Anti-forensic techniques involved are invisible by nature. Chainkit adds new real-time visibility to these steps in a cyber attack/kill chain, reducing mean time to detection of modern cyber attacks, reducing false negatives. 
 
 ## Automation
-`insert paragraph here`
+Unlike confidentiality (via encryption, authentication & authorization, data loss prevention, ...) and availability (snapshots, backups, archives, ...) in the big data and cloud era, integrity of streaming apps (SaaS) and data sets across multiple transformations, has not been automated. Chainkit's [eXtended Integrity Monitoring (XIM)](https://chainkit.com/xim-whitepaper) automates previously manual security and privacy integrity compensating controls.
 
 ## The bottom line
 Chainkit delivers users explicit verification of the integrity of data, with provenance and lineage - enabling users to guard against threats that compromise data integrity throughout the entire data lifecycle. 
