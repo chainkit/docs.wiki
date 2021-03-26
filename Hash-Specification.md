@@ -234,11 +234,9 @@ a=b|c=d
 
 # TODOs
 
-1. Ensure all systems are logically unified: ELK, Splunk, QRadar.
-1. The current problem is that all fields are not unified so we cannot easily move to another system.
-1. All fields need to be the same format and have the same fields in all systems. We need an interchange event format.
-1. The format should be JSON so that we can parse/debug data easier.
-1. Add a field for the hash algorithm. If unspecified, we use SHA-256. In the future, we support strong hash algorithms. E.g.: HMAC-SHA256 (with key from user), SHA3, SHA5, ssdeep (fuzzy hashing)
-1. Ensure we do UUID based stamping so that we can avoid replays
+1. Ensure all systems are logically unified: Asure Sentinel, ELK, QRadar, Splunk
+1. Unify format for all fields are so we can easily verify any log to any SIEM
+1. Add a field for the hash algorithm. If unspecified, we use SHA-256. We also support strong hash algorithms. E.g.: SHA-2048, HMAC-SHA256 (with key from user), SHA3, SHA5, ssdeep (fuzzy hashing)
+1. Ensure we do UUID based stamping to avoid replays
 
 
