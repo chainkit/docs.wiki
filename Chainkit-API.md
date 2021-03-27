@@ -71,39 +71,9 @@ Sample Register Workflow
     * This request gets a transaction hash from the transaction receipt after writing into the ether blockchain ('storage = public')
 
 
-# BulkRegister API
-
-* POST /bulkRegister
-    * Requires an Authorization: Bearer <token> header
-    * Requires QueryParams:  a list of assets (hash) and a storage (only one storage)
-        * Required fields:
-            * List of assets(this is a list of the crypto hash of your data that you wish to register)
-            * storage -- not multi chain supported, so use only one storage type.\
-            NOTE: The ETH test net is very slow due to high traffic.
-            * Example:
-            `assets={hash1}&assets={hash2}&assets={hash3}&storage={public}`
-    * Returns a list of an entity id for the registered hash immediately. Transaction hash in dynamoDB will be updated after transactions go through
-        * Tip: Do not lose this entity Ids, we recommend storing it along with the metadata of your file or data that you hashed and registered. You'll use this entity Id and a fresh version of the hash to verify the data later.
-
-Sample Register Workflow
-* Register a digital entity
-
-    Sample request:
-
-    ```bash
-    curl -X POST \
-    https://api.chainkit.com/bulkRegister?assets={$hash1}&assets={$hash2}&assets={$hash3}&storage={public} \
-    -H 'Authorization: Bearer tewr6867tre254123gerw...'
-    ```
-
-    Sample response: 
-
-    ```6472310544002350978,5649110910991902369,6058080910136885651```
-
-    * The response is a list of the asset ids assigned to that hash
-    * This request gets a transaction hash from the transaction receipt after writing into the blockchain (ex: 'storage = public')
-
 # Verify API
+
+* GET /verify
 
 * Verify a registered entity
     * Requires an Authorization: Bearer <token> header
@@ -125,54 +95,20 @@ Sample Register Workflow
     * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns false
     * If users use the ether then the verify api also get a transaction hash from the transaction receipt.
 
-# BulkVerify API
+# Entity Ids API 
 
-*  GET /bulkVerify
 
-    * Requires an Authorization: Bearer <token> header
-    * Requires queryParams: a list of assets, a list of assetIds (hash and assetId must be match) and storage
-    * Verifies whether or not hash is the same as the stored hash for that entity ID as well as checking if the storage contains the has
-    * Returns a list of boolean: true if the submitted hash for that entity ID matches what was originally registered in the storage, or false if there is no match in the storage. If the storage is not matched then returns 'there is no digital asset (6472310544002350978) registered against this public storage'
-    * In DB, result = 1 if true, result = 0 if false, and result = 2 if the storage was wrong.
-
-* Verify a hash matches the stored hash for an asset
-    * Sample request
-
-        ```bash
-        curl -X GET \
-             'https://api.chainkit.com/bulkVerify/?assets={hash1}&assets={hash2}&assetIds={assetId1}&assetIds={assetId2}&storage={public} \
-             -H 'Authorization: Bearer tewr6867tre254123gerw...'
-        ```
-
-    * Sample response: 
-
-       ```true,false```
- 
-    * In the sample, hash1 and asset id must be match. Users can obtain an asset id from Registration API.
-    * The Header `Authorization: Bearer {{accessToken}}`  is the token for the authenticated the user attempting to verify the hash.
-    * If the provided user has appropriate permissions on an access policy for the provided asset and the provided hash matches the stored hash for the provided asset, returns **true**
-    * If the user does not have appropriate permissions on an access policy for the provided asset or the provided hash does not match the stored hash for the provided asset, returns **false**
-
-# Audit Logs
-
-We're currently working with a number of early users to collect feedback and input for our audit logging features and roadmap. While we capture a tremendous amount of audit trail data, in this release, the API exposes minimal functionality and is essentially a raw export while we better understand the needs of our customers around audit trails. Please send feature suggestions and recommendations for our audit log roadmap to support@chainkit.com 
-
-* GET /logs
+* GET /getEntityId
     * Requires an `Authorization: Bearer {{accessToken}}` header
-    * Returns all access logs, as a list of Access objects
+    * Returns all entity ids
 
-* Access, which has three fields:
-    * assetId: The id of the asset that was the subject of this Access
-    * timestamp: The timestamp, in milliseconds since the Unix epoch, that the Access was attempted at
-    * transactionHash: Transaction Hash from the blockchain
-
-Sample Audit Log API Workflow
+Sample Entity Id API Workflow
 
 * Sample request
 
     ```bash
     curl -X GET \
-      https://api.chainkit.com/logs -H 'Authorization: Bearer tewr6867tre254123gerw'
+      https://api.chainkit.com/getEntityId -H 'Authorization: Bearer tewr6867tre254123gerw'
     ```
 
 * Sample response
@@ -180,12 +116,61 @@ Sample Audit Log API Workflow
     ```json
     [
       {
-        "assetId":"6747513168428382018",
-        "transactionHash":"0x4f05b0a83493d0cfdf7cc60b04661fdc3a6b6f1de00901908b299ccf102abbcd",
-        "Timestamp":"1556926744798"
+      "creation_date": "Tue Mar 16 07:09:22 UTC 2021",
+      "storage": "pencil",
+      "entity_id": "6358479363416465815",
+      "transaction_hash": "asdfbvgRweqr"
+      },
+      {
+      "creation_date": "Tue Nov 24 23:03:48 UTC 2020",
+      "storage": "pencil",
+      "entity_id": "6078716591386968531",
+      "transaction_hash": "qwklqrwiEHwi"
       }
     ]
     ```
 
-    * As of now, there are no parameters required but decoding the access token filter with the username and showing this user's results.
-    * Failed accesses are flushed to the blockchain immediately. Successful requests are batched and flushed to the blockchain when either enough successful access attempts have accumulated or a defined amount of time has elapsed (currently one minute)
+    * There are no parameters required but decoding the access token filter with the username and showing this user's results.
+    * All entity Ids are retrieved by the given username from the access token.
+
+# Logs API 
+
+
+* GET /getLogs
+    * Requires an `Authorization: Bearer {{accessToken}}` header and the registered entity id
+    * Returns all logs for the given entity id
+
+Sample Audit Log API Workflow
+
+* Sample request
+
+    ```bash
+    curl -X GET \
+      https://api.chainkit.com/getLogs/{entityId} -H 'Authorization: Bearer tewr6867tre254123gerw'
+    ```
+
+* Sample response
+
+    ```json
+    [
+      {
+       "verified": "True",
+       "creation_date": "Fri Jan 29 23:21:51 UTC 2021",
+       "storage": "pencil",
+       "entity_id": "5635723255437431455",
+       "transaction_hash": "akhiekIKEMfn"
+      },
+      {
+       "verified": "False",
+       "creation_date": "Fri Jan 28 23:20:50 UTC 2021",
+       "storage": "pencil",
+       "entity_id": "5635723255437431455",
+       "transaction_hash": "GJkemmhfdhLFJjd"
+      }
+
+
+    ]
+    ```
+
+    * The access token is required and the registered entity id is also required.
+    * Returns all audit logs so we can check each information including past results.
