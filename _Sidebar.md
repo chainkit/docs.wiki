@@ -1,6 +1,5 @@
 Command Line Interface
-* [Chainkit CLI repo](https://github.com/chainkit/ckcli)
-* [Get started](https://github.com/chainkit/docs/wiki/CKCLI-Get-Started)
+* [Get started with the Chainkit CLI](https://github.com/chainkit/docs/wiki/CKCLI-Get-Started)
 * [How to: harden your Git repo](https://chainkit.com/blog/how-we-hacker-proof-our-git-repos-using-chainkit)
 
 See it in action
