@@ -37,6 +37,9 @@ The overview whitepaper identifies the following data integrity threats:
 * human error
 * and others
 
+## Utility NFTs
+Aside from popular curated Art & pop culture Collectibles use cases, the volume market for NFTs will be Utility. In provenance and lineage of all data, code and AI/machine learning pipelines. Chainkit is adding NiftyKit(tm) extensions to our PaaS for automatic free minting of NFTs from any source in real-time. More examples here: https://www.linkedin.com/pulse/enterprise-nft-oxymoron-signal-val-bercovici/
+
 ## Unchecked Privilege Escalation
 Privileged Access Management (PAM) cyber security solutions manage and protect the credentials of root/Admin accounts. However, [GoldenSAML](https://www.splunk.com/en_us/blog/security/a-golden-saml-journey-solarwinds-continued.html) and similar techniques now bypass authentication and 2FA/MFA of privileged accounts. The resulting damage from abused root/Admin tokens/Tickets remains unchecked and undetected without automated integrity monitoring of code and data.
 
