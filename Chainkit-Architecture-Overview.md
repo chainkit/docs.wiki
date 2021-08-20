@@ -11,20 +11,20 @@
 * [AWS Regions across the globe supported by Chainkit](https://github.com/chainkit/docs/wiki/Chainkit-Architecture-Overview#cloud-regions-across-the-globe)
 
 # Infrastructure Basic Blocks
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-basicBlocks.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-basicBlocks.png)
 # Private Blockchain Infrastructure
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-privateBlockchain.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-privateBlockchain.png)
 # Ethereum
 ## Architecture Diagram
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-ethereumArchitecture.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-ethereumArchitecture.png)
 ## Ethereum Smart Contracts - Solidity
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-ethereumSmartContracts.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-ethereumSmartContracts.png)
 # Sawtooth
 ## Architecture Diagram
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-sawtoothArchitecture.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-sawtoothArchitecture.png)
 # Hyperledger
 ## Architecture Diagram
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-hyperledgerFabric.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-hyperledgerFabric.png)
 # Cloud Regions Across the Globe
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/BirdsEye-cloudRegions.png)
+![](https://github.com/chainkit/docs/blob/main/Images/BirdsEye-cloudRegions.png)
 
