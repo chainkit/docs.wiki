@@ -8,7 +8,7 @@ integration.
 
 # Overview
 Azure Sentinel is basically: Connectors+Event Collection+Analytics. It’s a drop-in Microsoft replacement for Splunk.
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SentinelPlugin-overview.png)
+![](https://github.com/chainkit/docs/blob/main/Images/SentinelPlugin-overview.png)
 
 # Product Dos and Don'ts
 Sentinel isn’t meant to be opened up. It ingests data, but does not allow plug-ins to query from it. Here is what Chainkit's current product matrix for Sentinel looks like, from a very high level:
