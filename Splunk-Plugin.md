@@ -6,15 +6,15 @@
 
 
 # Overall Flow
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SplunkPlugin-flow.png)
+![](https://github.com/chainkit/docs/blob/main/Images/SplunkPlugin-flow.png)
 
 
 # Input Configuration
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SplunkPlugin-input.png)
+![](https://github.com/chainkit/docs/blob/main/Images/SplunkPlugin-input.png)
 
 
 # How Plugin Works
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/SplunkPlugin-how.png)
+![](https://github.com/chainkit/docs/blob/main/Images/SplunkPlugin-how.png)
 
 
 # How Plugin is Installed
