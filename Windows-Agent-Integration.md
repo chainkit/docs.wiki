@@ -1,5 +1,5 @@
 # Overall Architecture
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/WinAgent-architecture.png)
+![](https://github.com/chainkit/docs/blob/main/Images/WinAgent-architecture.png)
 
 # Description of Components
 
