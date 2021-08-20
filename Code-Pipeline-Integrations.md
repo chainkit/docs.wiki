@@ -24,27 +24,27 @@ A common deployment sample, where the Chainkit CLI can be added to register and 
 
 Here are the identified places for Chains of Custody:
 ## Development Environment, including Git Hashes
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-devEnv.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-devEnv.png)
 
 ## AWS Code Build + Dockerfile + Artifact
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-AWScodeBuildDockerArtifact.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-AWScodeBuildDockerArtifact.png)
 
 ## AWS Code Deploy Artifact
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-AWScodeDeployArtifact.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-AWScodeDeployArtifact.png)
 
 ## Docker Layer Hashes + ECR
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-DockerLayerHashes.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-DockerLayerHashes.png)
 
 ## End to End Workflow Logs
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-End2EndworkflowLogs.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-End2EndworkflowLogs.png)
 
 ## AWS Configuration during Deploy
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-AWSconfigDeploy.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-AWSconfigDeploy.png)
 
 ## DB/Data Transactions
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-DBdataTx.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-DBdataTx.png)
 
 ## Production Logs
-![](https://github.com/chainkit/docs/blob/jhansenc-images-CodePipelineIntegrations/CodePipelineInteegration-ProductionLogs.png)
+![](https://github.com/chainkit/docs/blob/main/Images/CodePipelineInteegration-ProductionLogs.png)
 
 
