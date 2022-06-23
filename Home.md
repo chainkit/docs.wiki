@@ -1,4 +1,4 @@
-# Welcome to Chainkit
+# Welcome to Chainkit (Foundation of GreeNFT+CLICK)
 
 1. [What is Chainkit?](#)
 1. [What problem does it solve?](https://github.com/chainkit/docs/wiki#what-problem-does-it-solve)
@@ -16,7 +16,7 @@
     1. [Sentinel Plugin Scope](Sentinel-Plugin-Scope)
 
 # What is Chainkit?
-Chainkit is a service (PaaS & SaaS) platform that verifies the integrity of code and data, of any type in motion and at rest. That code and data can be processed through multiple transformations in simple or complex pipelines. Chainkit automates objective integrity verification at multiple stages and throughout multiple transformations of each respective code and data lifecycle.
+Chainkit is the basis of a hyper-scale NFT service (PaaS & SaaS) platform that verifies the integrity of any digital item, in motion and at rest. In the shape of code (Smart Contracts) and data (ERC-721, ERC-1155) can be processed through multiple transformations in simple or complex pipelines. Chainkit automates objective integrity verification at multiple stages and throughout multiple transformations of each respective code and data lifecycle.
 For example, objective verification at any granularity of CI/CD dependencies, builds, artifacts, packaging, distribution and app runtime integrity. Or data transformed from an s3 bucket to be analyzed on Snowflake, then transformed again before visualization on Tableau.
 Each verified code or data transformation forms a link in a limitless objectively verifiable, tamper-evident chain of trust.
 
