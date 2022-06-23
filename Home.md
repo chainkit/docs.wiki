@@ -17,7 +17,7 @@
 
 # What is Chainkit?
 Chainkit is the basis of a hyper-scale NFT service (PaaS & SaaS) platform that verifies the integrity of any digital item, in motion and at rest. In the shape of code (including Smart Contracts) and data (including ERC-721, ERC-1155) which is processed through multiple transformations, in simple or complex pipelines. Chainkit automates objective integrity verification at multiple stages and throughout multiple transformations of each respective code and data lifecycle.
-For example, hyper-scale objective verification at any granularity and volume of NFT Minting, Listing & Sales, or CI/CD dependencies, builds, artifacts, packaging, distribution and app runtime integrity. Other examples include data transformed from an s3 bucket to be analyzed on Snowflake, then transformed again before visualization on Tableau.
+For example, hyper-scale objective verification at any granularity and volume (> millions per second) of NFT Minting, Listing & Sales, or CI/CD dependencies, builds, artifacts, packaging, distribution and app runtime integrity. Other examples include data transformed from an s3 bucket to be analyzed on Snowflake, then transformed again before visualization on Tableau.
 Each verified code or data transformation forms a link in a limitless objectively verifiable, tamper-evident chain of trust.
 
 # What problem does it solve?
